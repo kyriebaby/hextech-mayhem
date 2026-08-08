@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #050505;
+  --surface: #0d0d0d;
+  --surface-elevated: #161616;
+  --surface-card: #1d1d1d;
+  --hairline: #2a2a2a;
+  --hairline-strong: #3d3d3d;
+  --ink: #f2f2f2;
+  --body: #b9b9b9;
+  --mute: #757575;
+  --accent: #76b900;
+  --accent-dark: #5a8d00;
+  --accent-soft: rgba(118, 185, 0, 0.14);
+  --tier-silver: #c0c7d1;
+  --tier-gold: #ffc533;
+  --tier-prism: #d48cff;
+  --good: #76b900;
+  --bad: #e52020;
+  --radius: 2px;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-elevated: var(--surface-elevated);
+  --color-card: var(--surface-card);
+  --color-hairline: var(--hairline);
+  --color-hairline-strong: var(--hairline-strong);
+  --color-ink: var(--ink);
+  --color-body: var(--body);
+  --color-mute: var(--mute);
+  --color-accent: var(--accent);
+  --color-accent-dark: var(--accent-dark);
+  --color-tier-silver: var(--tier-silver);
+  --color-tier-gold: var(--tier-gold);
+  --color-tier-prism: var(--tier-prism);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --font-sans: var(--font-sora);
+  --font-mono: var(--font-plex);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(1100px 480px at 18% -8%, rgba(118, 185, 0, 0.07), transparent 55%),
+    var(--canvas);
+  font-family: var(--font-sora), system-ui, sans-serif;
+}
+
+::selection {
+  background: rgba(118, 185, 0, 0.35);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-rise {
+  animation: rise 140ms ease-out both;
+}
+
+/* NVIDIA-style decorative corner square used as section marker */
+.corner-square {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  background: var(--accent);
+  flex-shrink: 0;
+}

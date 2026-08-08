@@ -1,0 +1,1389 @@
+{
+  "updatedAt": "2026-08-08T12:26:09.616Z",
+  "champions": [
+    {
+      "key": "vayne",
+      "name": "暗夜猎手",
+      "champion_id": 67,
+      "tier": 1,
+      "rank": 1,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Vayne.png"
+    },
+    {
+      "key": "jinx",
+      "name": "暴走萝莉",
+      "champion_id": 222,
+      "tier": 1,
+      "rank": 2,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Jinx.png"
+    },
+    {
+      "key": "caitlyn",
+      "name": "皮城女警",
+      "champion_id": 51,
+      "tier": 1,
+      "rank": 3,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Caitlyn.png"
+    },
+    {
+      "key": "sett",
+      "name": "腕豪",
+      "champion_id": 875,
+      "tier": 2,
+      "rank": 4,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Sett.png"
+    },
+    {
+      "key": "seraphine",
+      "name": "星籁歌姬",
+      "champion_id": 147,
+      "tier": 2,
+      "rank": 5,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Seraphine.png"
+    },
+    {
+      "key": "yunara",
+      "name": "不破之誓",
+      "champion_id": 804,
+      "tier": 2,
+      "rank": 6,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Yunara.png"
+    },
+    {
+      "key": "graves",
+      "name": "法外狂徒",
+      "champion_id": 104,
+      "tier": 2,
+      "rank": 7,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Graves.png"
+    },
+    {
+      "key": "morgana",
+      "name": "堕落天使",
+      "champion_id": 25,
+      "tier": 2,
+      "rank": 8,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Morgana.png"
+    },
+    {
+      "key": "brand",
+      "name": "复仇焰魂",
+      "champion_id": 63,
+      "tier": 2,
+      "rank": 9,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Brand.png"
+    },
+    {
+      "key": "lillia",
+      "name": "含羞蓓蕾",
+      "champion_id": 876,
+      "tier": 2,
+      "rank": 10,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Lillia.png"
+    },
+    {
+      "key": "drmundo",
+      "name": "祖安狂人",
+      "champion_id": 36,
+      "tier": 3,
+      "rank": 11,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/DrMundo.png"
+    },
+    {
+      "key": "kayle",
+      "name": "正义天使",
+      "champion_id": 10,
+      "tier": 3,
+      "rank": 12,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Kayle.png"
+    },
+    {
+      "key": "alistar",
+      "name": "牛头酋长",
+      "champion_id": 12,
+      "tier": 3,
+      "rank": 13,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Alistar.png"
+    },
+    {
+      "key": "ashe",
+      "name": "寒冰射手",
+      "champion_id": 22,
+      "tier": 3,
+      "rank": 14,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Ashe.png"
+    },
+    {
+      "key": "ahri",
+      "name": "九尾妖狐",
+      "champion_id": 103,
+      "tier": 3,
+      "rank": 15,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Ahri.png"
+    },
+    {
+      "key": "tahmkench",
+      "name": "河流之王",
+      "champion_id": 223,
+      "tier": 3,
+      "rank": 16,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/TahmKench.png"
+    },
+    {
+      "key": "sion",
+      "name": "亡灵战神",
+      "champion_id": 14,
+      "tier": 3,
+      "rank": 17,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Sion.png"
+    },
+    {
+      "key": "sona",
+      "name": "琴瑟仙女",
+      "champion_id": 37,
+      "tier": 3,
+      "rank": 18,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Sona.png"
+    },
+    {
+      "key": "aurora",
+      "name": "双界灵兔",
+      "champion_id": 893,
+      "tier": 3,
+      "rank": 19,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Aurora.png"
+    },
+    {
+      "key": "teemo",
+      "name": "迅捷斥候",
+      "champion_id": 17,
+      "tier": 3,
+      "rank": 20,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Teemo.png"
+    },
+    {
+      "key": "viktor",
+      "name": "奥术先驱",
+      "champion_id": 112,
+      "tier": 3,
+      "rank": 21,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Viktor.png"
+    },
+    {
+      "key": "hwei",
+      "name": "异画师",
+      "champion_id": 910,
+      "tier": 3,
+      "rank": 22,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Hwei.png"
+    },
+    {
+      "key": "aurelionsol",
+      "name": "铸星龙王",
+      "champion_id": 136,
+      "tier": 3,
+      "rank": 23,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/AurelionSol.png"
+    },
+    {
+      "key": "tristana",
+      "name": "麦林炮手",
+      "champion_id": 18,
+      "tier": 3,
+      "rank": 24,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Tristana.png"
+    },
+    {
+      "key": "syndra",
+      "name": "暗黑元首",
+      "champion_id": 134,
+      "tier": 3,
+      "rank": 25,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Syndra.png"
+    },
+    {
+      "key": "aphelios",
+      "name": "残月之肃",
+      "champion_id": 523,
+      "tier": 3,
+      "rank": 26,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Aphelios.png"
+    },
+    {
+      "key": "xayah",
+      "name": "逆羽",
+      "champion_id": 498,
+      "tier": 3,
+      "rank": 27,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Xayah.png"
+    },
+    {
+      "key": "ryze",
+      "name": "符文法师",
+      "champion_id": 13,
+      "tier": 3,
+      "rank": 28,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Ryze.png"
+    },
+    {
+      "key": "twistedfate",
+      "name": "卡牌大师",
+      "champion_id": 4,
+      "tier": 3,
+      "rank": 29,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/TwistedFate.png"
+    },
+    {
+      "key": "shen",
+      "name": "暮光之眼",
+      "champion_id": 98,
+      "tier": 3,
+      "rank": 30,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Shen.png"
+    },
+    {
+      "key": "maokai",
+      "name": "扭曲树精",
+      "champion_id": 57,
+      "tier": 3,
+      "rank": 31,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Maokai.png"
+    },
+    {
+      "key": "samira",
+      "name": "沙漠玫瑰",
+      "champion_id": 360,
+      "tier": 3,
+      "rank": 32,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Samira.png"
+    },
+    {
+      "key": "yuumi",
+      "name": "魔法猫咪",
+      "champion_id": 350,
+      "tier": 3,
+      "rank": 33,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Yuumi.png"
+    },
+    {
+      "key": "milio",
+      "name": "明烛",
+      "champion_id": 902,
+      "tier": 3,
+      "rank": 34,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Milio.png"
+    },
+    {
+      "key": "missfortune",
+      "name": "赏金猎人",
+      "champion_id": 21,
+      "tier": 3,
+      "rank": 35,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/MissFortune.png"
+    },
+    {
+      "key": "sivir",
+      "name": "战争女神",
+      "champion_id": 15,
+      "tier": 3,
+      "rank": 36,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Sivir.png"
+    },
+    {
+      "key": "singed",
+      "name": "炼金术士",
+      "champion_id": 27,
+      "tier": 3,
+      "rank": 37,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Singed.png"
+    },
+    {
+      "key": "rell",
+      "name": "镕铁少女",
+      "champion_id": 526,
+      "tier": 3,
+      "rank": 38,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Rell.png"
+    },
+    {
+      "key": "janna",
+      "name": "风暴之怒",
+      "champion_id": 40,
+      "tier": 3,
+      "rank": 39,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Janna.png"
+    },
+    {
+      "key": "yasuo",
+      "name": "疾风剑豪",
+      "champion_id": 157,
+      "tier": 4,
+      "rank": 40,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Yasuo.png"
+    },
+    {
+      "key": "malzahar",
+      "name": "虚空先知",
+      "champion_id": 90,
+      "tier": 4,
+      "rank": 41,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Malzahar.png"
+    },
+    {
+      "key": "leona",
+      "name": "曙光女神",
+      "champion_id": 89,
+      "tier": 4,
+      "rank": 42,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Leona.png"
+    },
+    {
+      "key": "velkoz",
+      "name": "虚空之眼",
+      "champion_id": 161,
+      "tier": 4,
+      "rank": 43,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Velkoz.png"
+    },
+    {
+      "key": "akshan",
+      "name": "影哨",
+      "champion_id": 166,
+      "tier": 4,
+      "rank": 44,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Akshan.png"
+    },
+    {
+      "key": "soraka",
+      "name": "众星之子",
+      "champion_id": 16,
+      "tier": 4,
+      "rank": 45,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Soraka.png"
+    },
+    {
+      "key": "kassadin",
+      "name": "虚空行者",
+      "champion_id": 38,
+      "tier": 4,
+      "rank": 46,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Kassadin.png"
+    },
+    {
+      "key": "nautilus",
+      "name": "深海泰坦",
+      "champion_id": 111,
+      "tier": 4,
+      "rank": 47,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Nautilus.png"
+    },
+    {
+      "key": "jax",
+      "name": "武器大师",
+      "champion_id": 24,
+      "tier": 4,
+      "rank": 48,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Jax.png"
+    },
+    {
+      "key": "ekko",
+      "name": "时间刺客",
+      "champion_id": 245,
+      "tier": 4,
+      "rank": 49,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Ekko.png"
+    },
+    {
+      "key": "zaahen",
+      "name": "不落魔锋",
+      "champion_id": 904,
+      "tier": 4,
+      "rank": 50,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Zaahen.png"
+    },
+    {
+      "key": "renata",
+      "name": "炼金男爵",
+      "champion_id": 888,
+      "tier": 4,
+      "rank": 51,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Renata.png"
+    },
+    {
+      "key": "rumble",
+      "name": "机械公敌",
+      "champion_id": 68,
+      "tier": 4,
+      "rank": 52,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Rumble.png"
+    },
+    {
+      "key": "gwen",
+      "name": "灵罗娃娃",
+      "champion_id": 887,
+      "tier": 4,
+      "rank": 53,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Gwen.png"
+    },
+    {
+      "key": "yone",
+      "name": "封魔剑魂",
+      "champion_id": 777,
+      "tier": 4,
+      "rank": 54,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Yone.png"
+    },
+    {
+      "key": "xinzhao",
+      "name": "德邦总管",
+      "champion_id": 5,
+      "tier": 4,
+      "rank": 55,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/XinZhao.png"
+    },
+    {
+      "key": "heimerdinger",
+      "name": "大发明家",
+      "champion_id": 74,
+      "tier": 4,
+      "rank": 56,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Heimerdinger.png"
+    },
+    {
+      "key": "zyra",
+      "name": "荆棘之兴",
+      "champion_id": 143,
+      "tier": 4,
+      "rank": 57,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Zyra.png"
+    },
+    {
+      "key": "zeri",
+      "name": "祖安花火",
+      "champion_id": 221,
+      "tier": 4,
+      "rank": 58,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Zeri.png"
+    },
+    {
+      "key": "masteryi",
+      "name": "无极剑圣",
+      "champion_id": 11,
+      "tier": 4,
+      "rank": 59,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/MasterYi.png"
+    },
+    {
+      "key": "zilean",
+      "name": "时光守护者",
+      "champion_id": 26,
+      "tier": 4,
+      "rank": 60,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Zilean.png"
+    },
+    {
+      "key": "illaoi",
+      "name": "海兽祭司",
+      "champion_id": 420,
+      "tier": 4,
+      "rank": 61,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Illaoi.png"
+    },
+    {
+      "key": "azir",
+      "name": "沙漠皇帝",
+      "champion_id": 268,
+      "tier": 4,
+      "rank": 62,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Azir.png"
+    },
+    {
+      "key": "hecarim",
+      "name": "战争之影",
+      "champion_id": 120,
+      "tier": 4,
+      "rank": 63,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Hecarim.png"
+    },
+    {
+      "key": "orianna",
+      "name": "发条魔灵",
+      "champion_id": 61,
+      "tier": 4,
+      "rank": 64,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Orianna.png"
+    },
+    {
+      "key": "fiora",
+      "name": "无双剑姬",
+      "champion_id": 114,
+      "tier": 4,
+      "rank": 65,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Fiora.png"
+    },
+    {
+      "key": "nami",
+      "name": "唤潮鲛姬",
+      "champion_id": 267,
+      "tier": 4,
+      "rank": 66,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Nami.png"
+    },
+    {
+      "key": "sejuani",
+      "name": "北地之怒",
+      "champion_id": 113,
+      "tier": 4,
+      "rank": 67,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Sejuani.png"
+    },
+    {
+      "key": "lulu",
+      "name": "仙灵女巫",
+      "champion_id": 117,
+      "tier": 4,
+      "rank": 68,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Lulu.png"
+    },
+    {
+      "key": "galio",
+      "name": "正义巨像",
+      "champion_id": 3,
+      "tier": 4,
+      "rank": 69,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Galio.png"
+    },
+    {
+      "key": "shyvana",
+      "name": "龙血武姬",
+      "champion_id": 102,
+      "tier": 4,
+      "rank": 70,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Shyvana.png"
+    },
+    {
+      "key": "belveth",
+      "name": "虚空女皇",
+      "champion_id": 200,
+      "tier": 4,
+      "rank": 71,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Belveth.png"
+    },
+    {
+      "key": "kayn",
+      "name": "影流之镰",
+      "champion_id": 141,
+      "tier": 4,
+      "rank": 72,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Kayn.png"
+    },
+    {
+      "key": "ivern",
+      "name": "翠神",
+      "champion_id": 427,
+      "tier": 4,
+      "rank": 73,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Ivern.png"
+    },
+    {
+      "key": "nasus",
+      "name": "沙漠死神",
+      "champion_id": 75,
+      "tier": 4,
+      "rank": 74,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Nasus.png"
+    },
+    {
+      "key": "fiddlesticks",
+      "name": "远古恐惧",
+      "champion_id": 9,
+      "tier": 4,
+      "rank": 75,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Fiddlesticks.png"
+    },
+    {
+      "key": "kalista",
+      "name": "复仇之矛",
+      "champion_id": 429,
+      "tier": 4,
+      "rank": 76,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Kalista.png"
+    },
+    {
+      "key": "taric",
+      "name": "瓦洛兰之盾",
+      "champion_id": 44,
+      "tier": 4,
+      "rank": 77,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Taric.png"
+    },
+    {
+      "key": "skarner",
+      "name": "上古领主",
+      "champion_id": 72,
+      "tier": 4,
+      "rank": 78,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Skarner.png"
+    },
+    {
+      "key": "annie",
+      "name": "黑暗之女",
+      "champion_id": 1,
+      "tier": 4,
+      "rank": 79,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Annie.png"
+    },
+    {
+      "key": "reksai",
+      "name": "虚空遁地兽",
+      "champion_id": 421,
+      "tier": 4,
+      "rank": 80,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/RekSai.png"
+    },
+    {
+      "key": "kled",
+      "name": "暴怒骑士",
+      "champion_id": 240,
+      "tier": 4,
+      "rank": 81,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Kled.png"
+    },
+    {
+      "key": "poppy",
+      "name": "圣锤之毅",
+      "champion_id": 78,
+      "tier": 4,
+      "rank": 82,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Poppy.png"
+    },
+    {
+      "key": "briar",
+      "name": "狂厄蔷薇",
+      "champion_id": 233,
+      "tier": 4,
+      "rank": 83,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Briar.png"
+    },
+    {
+      "key": "vladimir",
+      "name": "猩红收割者",
+      "champion_id": 8,
+      "tier": 4,
+      "rank": 84,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Vladimir.png"
+    },
+    {
+      "key": "evelynn",
+      "name": "痛苦之拥",
+      "champion_id": 28,
+      "tier": 4,
+      "rank": 85,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Evelynn.png"
+    },
+    {
+      "key": "kogmaw",
+      "name": "深渊巨口",
+      "champion_id": 96,
+      "tier": 4,
+      "rank": 86,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/KogMaw.png"
+    },
+    {
+      "key": "draven",
+      "name": "荣耀行刑官",
+      "champion_id": 119,
+      "tier": 4,
+      "rank": 87,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Draven.png"
+    },
+    {
+      "key": "nilah",
+      "name": "不羁之悦",
+      "champion_id": 895,
+      "tier": 4,
+      "rank": 88,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Nilah.png"
+    },
+    {
+      "key": "ambessa",
+      "name": "铁血狼母",
+      "champion_id": 799,
+      "tier": 4,
+      "rank": 89,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Ambessa.png"
+    },
+    {
+      "key": "elise",
+      "name": "蜘蛛女皇",
+      "champion_id": 60,
+      "tier": 4,
+      "rank": 90,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Elise.png"
+    },
+    {
+      "key": "vex",
+      "name": "愁云使者",
+      "champion_id": 711,
+      "tier": 4,
+      "rank": 91,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Vex.png"
+    },
+    {
+      "key": "yorick",
+      "name": "牧魂人",
+      "champion_id": 83,
+      "tier": 4,
+      "rank": 92,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Yorick.png"
+    },
+    {
+      "key": "riven",
+      "name": "放逐之刃",
+      "champion_id": 92,
+      "tier": 4,
+      "rank": 93,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Riven.png"
+    },
+    {
+      "key": "gnar",
+      "name": "迷失之牙",
+      "champion_id": 150,
+      "tier": 4,
+      "rank": 94,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Gnar.png"
+    },
+    {
+      "key": "warwick",
+      "name": "祖安怒兽",
+      "champion_id": 19,
+      "tier": 4,
+      "rank": 95,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Warwick.png"
+    },
+    {
+      "key": "olaf",
+      "name": "狂战士",
+      "champion_id": 2,
+      "tier": 4,
+      "rank": 96,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Olaf.png"
+    },
+    {
+      "key": "taliyah",
+      "name": "岩雀",
+      "champion_id": 163,
+      "tier": 4,
+      "rank": 97,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Taliyah.png"
+    },
+    {
+      "key": "volibear",
+      "name": "不灭狂雷",
+      "champion_id": 106,
+      "tier": 4,
+      "rank": 98,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Volibear.png"
+    },
+    {
+      "key": "fizz",
+      "name": "潮汐海灵",
+      "champion_id": 105,
+      "tier": 4,
+      "rank": 99,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Fizz.png"
+    },
+    {
+      "key": "nocturne",
+      "name": "永恒梦魇",
+      "champion_id": 56,
+      "tier": 4,
+      "rank": 100,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Nocturne.png"
+    },
+    {
+      "key": "tryndamere",
+      "name": "蛮族之王",
+      "champion_id": 23,
+      "tier": 4,
+      "rank": 101,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Tryndamere.png"
+    },
+    {
+      "key": "camille",
+      "name": "青钢影",
+      "champion_id": 164,
+      "tier": 4,
+      "rank": 102,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Camille.png"
+    },
+    {
+      "key": "rammus",
+      "name": "披甲龙龟",
+      "champion_id": 33,
+      "tier": 4,
+      "rank": 103,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Rammus.png"
+    },
+    {
+      "key": "corki",
+      "name": "英勇投弹手",
+      "champion_id": 42,
+      "tier": 4,
+      "rank": 104,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Corki.png"
+    },
+    {
+      "key": "vi",
+      "name": "皮城执法官",
+      "champion_id": 254,
+      "tier": 4,
+      "rank": 105,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Vi.png"
+    },
+    {
+      "key": "monkeyking",
+      "name": "齐天大圣",
+      "champion_id": 62,
+      "tier": 4,
+      "rank": 106,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/MonkeyKing.png"
+    },
+    {
+      "key": "amumu",
+      "name": "殇之木乃伊",
+      "champion_id": 32,
+      "tier": 4,
+      "rank": 107,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Amumu.png"
+    },
+    {
+      "key": "cassiopeia",
+      "name": "魔蛇之拥",
+      "champion_id": 69,
+      "tier": 4,
+      "rank": 108,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Cassiopeia.png"
+    },
+    {
+      "key": "gangplank",
+      "name": "海洋之灾",
+      "champion_id": 41,
+      "tier": 4,
+      "rank": 109,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Gangplank.png"
+    },
+    {
+      "key": "irelia",
+      "name": "刀锋舞者",
+      "champion_id": 39,
+      "tier": 4,
+      "rank": 110,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Irelia.png"
+    },
+    {
+      "key": "renekton",
+      "name": "荒漠屠夫",
+      "champion_id": 58,
+      "tier": 4,
+      "rank": 111,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Renekton.png"
+    },
+    {
+      "key": "veigar",
+      "name": "邪恶小法师",
+      "champion_id": 45,
+      "tier": 4,
+      "rank": 112,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Veigar.png"
+    },
+    {
+      "key": "varus",
+      "name": "惩戒之箭",
+      "champion_id": 110,
+      "tier": 4,
+      "rank": 113,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Varus.png"
+    },
+    {
+      "key": "senna",
+      "name": "涤魂圣枪",
+      "champion_id": 235,
+      "tier": 4,
+      "rank": 114,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Senna.png"
+    },
+    {
+      "key": "quinn",
+      "name": "德玛西亚之翼",
+      "champion_id": 133,
+      "tier": 4,
+      "rank": 115,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Quinn.png"
+    },
+    {
+      "key": "twitch",
+      "name": "瘟疫之源",
+      "champion_id": 29,
+      "tier": 4,
+      "rank": 116,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Twitch.png"
+    },
+    {
+      "key": "udyr",
+      "name": "兽灵行者",
+      "champion_id": 77,
+      "tier": 4,
+      "rank": 117,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Udyr.png"
+    },
+    {
+      "key": "rengar",
+      "name": "傲之追猎者",
+      "champion_id": 107,
+      "tier": 4,
+      "rank": 118,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Rengar.png"
+    },
+    {
+      "key": "viego",
+      "name": "破败之王",
+      "champion_id": 234,
+      "tier": 4,
+      "rank": 119,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Viego.png"
+    },
+    {
+      "key": "diana",
+      "name": "皎月女神",
+      "champion_id": 131,
+      "tier": 4,
+      "rank": 120,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Diana.png"
+    },
+    {
+      "key": "lissandra",
+      "name": "冰霜女巫",
+      "champion_id": 127,
+      "tier": 4,
+      "rank": 121,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Lissandra.png"
+    },
+    {
+      "key": "braum",
+      "name": "弗雷尔卓德之心",
+      "champion_id": 201,
+      "tier": 4,
+      "rank": 122,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Braum.png"
+    },
+    {
+      "key": "kennen",
+      "name": "狂暴之心",
+      "champion_id": 85,
+      "tier": 4,
+      "rank": 123,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Kennen.png"
+    },
+    {
+      "key": "kindred",
+      "name": "永猎双子",
+      "champion_id": 203,
+      "tier": 4,
+      "rank": 124,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Kindred.png"
+    },
+    {
+      "key": "smolder",
+      "name": "炽炎雏龙",
+      "champion_id": 901,
+      "tier": 4,
+      "rank": 125,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Smolder.png"
+    },
+    {
+      "key": "urgot",
+      "name": "无畏战车",
+      "champion_id": 6,
+      "tier": 4,
+      "rank": 126,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Urgot.png"
+    },
+    {
+      "key": "rakan",
+      "name": "幻翎",
+      "champion_id": 497,
+      "tier": 4,
+      "rank": 127,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Rakan.png"
+    },
+    {
+      "key": "ornn",
+      "name": "山隐之焰",
+      "champion_id": 516,
+      "tier": 4,
+      "rank": 128,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Ornn.png"
+    },
+    {
+      "key": "talon",
+      "name": "刀锋之影",
+      "champion_id": 91,
+      "tier": 4,
+      "rank": 129,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Talon.png"
+    },
+    {
+      "key": "qiyana",
+      "name": "元素女皇",
+      "champion_id": 246,
+      "tier": 4,
+      "rank": 130,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Qiyana.png"
+    },
+    {
+      "key": "karthus",
+      "name": "死亡颂唱者",
+      "champion_id": 30,
+      "tier": 4,
+      "rank": 131,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Karthus.png"
+    },
+    {
+      "key": "gragas",
+      "name": "酒桶",
+      "champion_id": 79,
+      "tier": 4,
+      "rank": 132,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Gragas.png"
+    },
+    {
+      "key": "sylas",
+      "name": "解脱者",
+      "champion_id": 517,
+      "tier": 4,
+      "rank": 133,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Sylas.png"
+    },
+    {
+      "key": "naafiri",
+      "name": "百裂冥犬",
+      "champion_id": 950,
+      "tier": 4,
+      "rank": 134,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Naafiri.png"
+    },
+    {
+      "key": "zac",
+      "name": "生化魔人",
+      "champion_id": 154,
+      "tier": 4,
+      "rank": 135,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Zac.png"
+    },
+    {
+      "key": "mordekaiser",
+      "name": "铁铠冥魂",
+      "champion_id": 82,
+      "tier": 4,
+      "rank": 136,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Mordekaiser.png"
+    },
+    {
+      "key": "jhin",
+      "name": "戏命师",
+      "champion_id": 202,
+      "tier": 4,
+      "rank": 137,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Jhin.png"
+    },
+    {
+      "key": "khazix",
+      "name": "虚空掠夺者",
+      "champion_id": 121,
+      "tier": 4,
+      "rank": 138,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Khazix.png"
+    },
+    {
+      "key": "karma",
+      "name": "天启者",
+      "champion_id": 43,
+      "tier": 4,
+      "rank": 139,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Karma.png"
+    },
+    {
+      "key": "ksante",
+      "name": "纳祖芒荣耀",
+      "champion_id": 897,
+      "tier": 4,
+      "rank": 140,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/KSante.png"
+    },
+    {
+      "key": "bard",
+      "name": "星界游神",
+      "champion_id": 432,
+      "tier": 4,
+      "rank": 141,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Bard.png"
+    },
+    {
+      "key": "ziggs",
+      "name": "爆破鬼才",
+      "champion_id": 115,
+      "tier": 4,
+      "rank": 142,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Ziggs.png"
+    },
+    {
+      "key": "pantheon",
+      "name": "不屈之枪",
+      "champion_id": 80,
+      "tier": 4,
+      "rank": 143,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Pantheon.png"
+    },
+    {
+      "key": "aatrox",
+      "name": "暗裔剑魔",
+      "champion_id": 266,
+      "tier": 4,
+      "rank": 144,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Aatrox.png"
+    },
+    {
+      "key": "zoe",
+      "name": "暮光星灵",
+      "champion_id": 142,
+      "tier": 4,
+      "rank": 145,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Zoe.png"
+    },
+    {
+      "key": "darius",
+      "name": "诺克萨斯之手",
+      "champion_id": 122,
+      "tier": 4,
+      "rank": 146,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Darius.png"
+    },
+    {
+      "key": "trundle",
+      "name": "巨魔之王",
+      "champion_id": 48,
+      "tier": 4,
+      "rank": 147,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Trundle.png"
+    },
+    {
+      "key": "katarina",
+      "name": "不祥之刃",
+      "champion_id": 55,
+      "tier": 4,
+      "rank": 148,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Katarina.png"
+    },
+    {
+      "key": "nunu",
+      "name": "雪原双子",
+      "champion_id": 20,
+      "tier": 4,
+      "rank": 149,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Nunu.png"
+    },
+    {
+      "key": "lux",
+      "name": "光辉女郎",
+      "champion_id": 99,
+      "tier": 4,
+      "rank": 150,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Lux.png"
+    },
+    {
+      "key": "zed",
+      "name": "影流之主",
+      "champion_id": 238,
+      "tier": 4,
+      "rank": 151,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Zed.png"
+    },
+    {
+      "key": "anivia",
+      "name": "冰晶凤凰",
+      "champion_id": 34,
+      "tier": 4,
+      "rank": 152,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Anivia.png"
+    },
+    {
+      "key": "akali",
+      "name": "离群之刺",
+      "champion_id": 84,
+      "tier": 4,
+      "rank": 153,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Akali.png"
+    },
+    {
+      "key": "xerath",
+      "name": "远古巫灵",
+      "champion_id": 101,
+      "tier": 4,
+      "rank": 154,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Xerath.png"
+    },
+    {
+      "key": "lucian",
+      "name": "圣枪游侠",
+      "champion_id": 236,
+      "tier": 4,
+      "rank": 155,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Lucian.png"
+    },
+    {
+      "key": "jarvaniv",
+      "name": "德玛西亚皇子",
+      "champion_id": 59,
+      "tier": 4,
+      "rank": 156,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/JarvanIV.png"
+    },
+    {
+      "key": "neeko",
+      "name": "万花通灵",
+      "champion_id": 518,
+      "tier": 4,
+      "rank": 157,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Neeko.png"
+    },
+    {
+      "key": "garen",
+      "name": "德玛西亚之力",
+      "champion_id": 86,
+      "tier": 4,
+      "rank": 158,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Garen.png"
+    },
+    {
+      "key": "swain",
+      "name": "诺克萨斯统领",
+      "champion_id": 50,
+      "tier": 4,
+      "rank": 159,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Swain.png"
+    },
+    {
+      "key": "leblanc",
+      "name": "诡术妖姬",
+      "champion_id": 7,
+      "tier": 4,
+      "rank": 160,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Leblanc.png"
+    },
+    {
+      "key": "malphite",
+      "name": "熔岩巨兽",
+      "champion_id": 54,
+      "tier": 5,
+      "rank": 161,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Malphite.png"
+    },
+    {
+      "key": "nidalee",
+      "name": "狂野女猎手",
+      "champion_id": 76,
+      "tier": 5,
+      "rank": 162,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Nidalee.png"
+    },
+    {
+      "key": "chogath",
+      "name": "虚空恐惧",
+      "champion_id": 31,
+      "tier": 5,
+      "rank": 163,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Chogath.png"
+    },
+    {
+      "key": "ezreal",
+      "name": "探险家",
+      "champion_id": 81,
+      "tier": 5,
+      "rank": 164,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Ezreal.png"
+    },
+    {
+      "key": "mel",
+      "name": "流光镜影",
+      "champion_id": 800,
+      "tier": 5,
+      "rank": 165,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Mel.png"
+    },
+    {
+      "key": "pyke",
+      "name": "血港鬼影",
+      "champion_id": 555,
+      "tier": 5,
+      "rank": 166,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Pyke.png"
+    },
+    {
+      "key": "locke",
+      "name": "灰烬驱魔人",
+      "champion_id": 805,
+      "tier": 5,
+      "rank": 167,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Locke.png"
+    },
+    {
+      "key": "thresh",
+      "name": "魂锁典狱长",
+      "champion_id": 412,
+      "tier": 5,
+      "rank": 168,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Thresh.png"
+    },
+    {
+      "key": "jayce",
+      "name": "未来守护者",
+      "champion_id": 126,
+      "tier": 5,
+      "rank": 169,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Jayce.png"
+    },
+    {
+      "key": "leesin",
+      "name": "盲僧",
+      "champion_id": 64,
+      "tier": 5,
+      "rank": 170,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/LeeSin.png"
+    },
+    {
+      "key": "shaco",
+      "name": "恶魔小丑",
+      "champion_id": 35,
+      "tier": 5,
+      "rank": 171,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Shaco.png"
+    },
+    {
+      "key": "kaisa",
+      "name": "虚空之女",
+      "champion_id": 145,
+      "tier": 5,
+      "rank": 172,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Kaisa.png"
+    },
+    {
+      "key": "blitzcrank",
+      "name": "蒸汽机器人",
+      "champion_id": 53,
+      "tier": 5,
+      "rank": 173,
+      "image_url": "https://opgg-static.akamaized.net/meta/images/lol/16.15.1/champion/Blitzcrank.png"
+    }
+  ]
+}
